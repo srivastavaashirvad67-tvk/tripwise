@@ -100,8 +100,13 @@ Then open `http://localhost:5500` in your browser.
 - **Tablet & Mobile (`<= 768px`)**: Sidebar collapses into a slide-over drawer plus a fixed 5-tab bottom navigation bar; weather and budget cards stack vertically; 7-day forecast cards scroll horizontally with snap points; modals fit comfortably within the mobile viewport.
 
 ## Screenshots
-- Add screenshots of the Dashboard (Light & Dark Mode), Itinerary Builder with Overlap Warning, Destination Comparison, and Mobile View before submitting.
-
+<img src="Screenshot%20(375).png" alt="TripWise Screenshot 1" width="100%" />
+<img src="Screenshot%20(376).png" alt="TripWise Screenshot 2" width="100%" />
+<img src="Screenshot%20(377).png" alt="TripWise Screenshot 3" width="100%" />
+<img src="Screenshot%20(378).png" alt="TripWise Screenshot 4" width="100%" />
+<img src="Screenshot%20(379).png" alt="TripWise Screenshot 5" width="100%" />
+<img src="Screenshot%20(380).png" alt="TripWise Screenshot 6" width="100%" />
+<img src="Screenshot%20(381).png" alt="TripWise Screenshot 7" width="100%" />
 ## Known Limitations
 - Exchange rates from the Frankfurter API cover European Central Bank currencies (some minor regional currencies default to `EUR` for conversion).
 - All user data is stored locally in the browser's `localStorage` without a cloud backend or cross-device sync (by design per project scope).
